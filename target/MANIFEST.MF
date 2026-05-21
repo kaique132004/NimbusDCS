@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: br.edu.dcs.Main
+Class-Path: lib/flyway-core.jar lib/flyway-pg.jar lib/hikari.jar lib/jackson-ann.jar lib/jackson-core.jar lib/jackson.jar lib/logback-core.jar lib/logback.jar lib/postgresql.jar lib/slf4j-api.jar lib/zxing-core.jar lib/zxing-javase.jar
+
